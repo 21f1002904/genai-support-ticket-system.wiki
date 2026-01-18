@@ -18,14 +18,14 @@ and response assistance. </p>
 <h2>Project Milestones </h2>
 <table>
 <tr> 
-<th>Milestone <th>
-<th>Description <th>
-<th>Status <th>
-</tr>
+ <th>Milestone </th>
+ <th>Description </th>
+ <th>Status </th>
+ </tr>
 <tr>
-<td>Milestone 1 </td>
-<td>Domain Finalization </td>
-<td>In Progress </td>
+ <td>Milestone 1 </td>
+ <td>Domain Finalization </td>
+ <td>In Progress </td>
  </tr>
  </table>
 
