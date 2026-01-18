@@ -43,5 +43,23 @@ and response assistance. </p>
  <td>Planned </td>
  </tr>
  </table>
+<h2>Documentation Structure </h2>
+<p>This wiki is organised as follows:</p>
+<ul>
+  <li>Milestone 1 - Domain Finalization</li>
+  <li>Problem Statement</li>
+  <li>Domain scope</li>
+  <li>Stakeholders</li>
+  <li>System Architecture</li>
+  <li>Future Enhancements</li>
+</ul> 
+<p> Each section will be updated as the project Progresses.</p>
+<h2>Repository and Project tracking</h2>
+<ul>
+ <li>Source code and issues are managed using GitHub</li>
+ <li>Project tasks are tracked using Github projects(Kanban Board)</li>
+ <li>Wiki serves as primary documentation source</li>
+</ul> 
+
 
 
