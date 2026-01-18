@@ -27,6 +27,21 @@ and response assistance. </p>
  <td>Domain Finalization </td>
  <td>In Progress </td>
  </tr>
+<tr>
+ <td>Milestone 2 </td>
+ <td>Problem Statement Definition </td>
+ <td>Planned </td>
+ </tr>
+<tr>
+ <td>Milestone 3 </td>
+ <td>Domain Scope and Construction </td>
+ <td>Planned </td>
+ </tr>
+<tr>
+ <td>Milestone 4 </td>
+ <td>Stakeholder Identification </td>
+ <td>Planned </td>
+ </tr>
  </table>
 
 
