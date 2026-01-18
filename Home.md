@@ -15,5 +15,16 @@ and response assistance. </p>
 <p>3:Functional and non-functional requirements. </p>
 <p>4:System architecture and design. </p>
 <p>5:Incremental implementation and testing </p>
+<h2>Project Milestones </h2>
+<table>
+<tr> 
+<th>Milestone <th>
+<th>Description <th>
+<th>Status <th>
+<td>Milestone 1 </td>
+<td>Domain Finalization </td>
+<td>In Progress </td>
+</tr>
+ </table>
 
 
