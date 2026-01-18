@@ -6,5 +6,5 @@ and response assistance. </p>
 <p>This Wiki documents the project planning, domain analysis, design decision and developement milestonesin a structured and traceable manner. </p>
 <br><br>
 <h2>Project Objectives: </h2>
-* To design a scalable support ticket management systm.
-* To leverage generative AI for intelligent ticket categrization and assistance.
+<p>.To design a scalable support ticket management systm.</p>
+<p>.To leverage generative AI for intelligent ticket categrization and assistance.</P>
