@@ -60,7 +60,7 @@ and response assistance. </p>
  <li>Project tasks are tracked using Github projects(Kanban Board)</li>
  <li>Wiki serves as primary documentation source</li>
 </ul> 
-<p><b>Author:</b>Ravindra Naithani</p>
+<p><b>Author:</b> Ravindra Naithani</p>
 <p><b>Project Type</b>Software Engineering Academic Project</p>
 
 
