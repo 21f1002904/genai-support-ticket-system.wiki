@@ -10,3 +10,12 @@ and response assistance. </p>
 <p>2:To leverage generative AI for intelligent ticket categrization and assistance.</P>
 <p>3:To improve response efficiency and support workflow automation. </p>
 <p>4:To follow standard software engineering practices across the project lifecycle. </p>
+<br>
+<h2>Project Scope: </h2>
+<p>1:Domain analysis and problem definition.</p>
+<p>2:Stakeholder identification..</P>
+<p>3:Functional and non-functional requirements. </p>
+<p>4:System architecture and design. </p>
+<p>5:Incremental implementation and testing </p>
+
+
