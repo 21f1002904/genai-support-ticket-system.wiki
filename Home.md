@@ -21,10 +21,12 @@ and response assistance. </p>
 <th>Milestone <th>
 <th>Description <th>
 <th>Status <th>
+</tr>
+<tr>
 <td>Milestone 1 </td>
 <td>Domain Finalization </td>
 <td>In Progress </td>
-</tr>
+ </tr>
  </table>
 
 
