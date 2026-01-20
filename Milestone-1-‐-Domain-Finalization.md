@@ -4,6 +4,11 @@ code under developement
   <li>What domain does this system belong to?</li>
   <li>Why this domain matters?</li>
 </ul>
+<p> Organisations receive large volume of support tickets through multiple channels such as email,
+portals,and chat.Manual handling leads to delayed responses. inconsistent prioritization, and high 
+operational cost .There is need for an intelligent system that can automatically classify, priotize 
+and assist in responding to support tickets using generative AI. 
+</p>
 <h2>Problem Statement:</h2>
 <ul>
    <li>Current issues in the support/ticket system</li>
